@@ -1,0 +1,27 @@
+{
+  "models": [
+    {
+      "name": "Custom CNN",
+      "test_accuracy": 0.9084,
+      "num_params": 130890,
+      "training_time_sec": 98.05083322525024
+    },
+    {
+      "name": "MobileNetV2 TL (deployed)",
+      "test_accuracy": 0.8689,
+      "num_params": 2423242,
+      "training_time_sec": 248.8918833732605
+    },
+    {
+      "name": "Ensemble (CNN + MobileNetV2)",
+      "test_accuracy": 0.916,
+      "num_params": 2554132,
+      "training_time_sec": 346.94271659851074
+    }
+  ],
+  "fine_tuning": {
+    "frozen_test_accuracy": 0.8689,
+    "finetuned_test_accuracy": 0.846,
+    "fine_tune_helped": false
+  }
+}
