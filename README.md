@@ -123,3 +123,4 @@ pytest tests/ -v
   crop, TensorFlow Lite export for mobile deployment, live Streamlit Cloud deployment.
 
 <!-- forgeops-e2e-check: real end-to-end pipeline verification, safe to revert/close -->
+<!-- second marker: verifying real checkout+inventory after worker fix -->
