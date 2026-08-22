@@ -121,3 +121,5 @@ pytest tests/ -v
 - Low resolution prevents fine-grained texture distinction (e.g., knit vs. woven fabric).
 - Future work: testing on real-world product photos instead of the curated Fashion-MNIST
   crop, TensorFlow Lite export for mobile deployment, live Streamlit Cloud deployment.
+
+<!-- forgeops-e2e-check: real end-to-end pipeline verification, safe to revert/close -->
